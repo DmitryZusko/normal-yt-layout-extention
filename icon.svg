@@ -1,0 +1,21 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- 3x3 grid of rounded squares -->
+  <defs>
+    <rect id="cell" width="32" height="32" rx="6" ry="6" fill="white" stroke="#cccccc" stroke-width="1" />
+  </defs>
+  <g id="grid">
+    <use href="#cell" x="8" y="8" />
+    <use href="#cell" x="48" y="8" />
+    <use href="#cell" x="88" y="8" />
+    <use href="#cell" x="8" y="48" />
+    <use href="#cell" x="48" y="48" />
+    <use href="#cell" x="88" y="48" />
+    <use href="#cell" x="8" y="88" />
+    <use href="#cell" x="48" y="88" />
+    <use href="#cell" x="88" y="88" />
+  </g>
+  <!-- Red YouTube logo background -->
+  <rect x="32" y="32" width="64" height="48" rx="8" ry="8" fill="#FF0000" />
+  <!-- Mirrored white play triangle (pointing left) -->
+  <polygon points="80,56 56,44 56,68" fill="white" />
+</svg>

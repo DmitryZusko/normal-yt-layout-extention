@@ -1,0 +1,24 @@
+{
+    "name": "Normal youtube layout",
+    "version": "0.1.0",
+    "description": "Normal youtube layout",
+    "icons": {
+    "128": "icon.png"
+},
+    "permissions": ["storage", "tabs"],
+    "host_permissions": ["https://*.youtube.com/*"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "content_scripts": [
+      {
+        "matches": ["https://*.youtube.com/*"],
+        "js": ["contentScript.js"]
+      }
+    ],
+    "web_accessible_resources": [],
+    "action": {
+      "default_popup": "menu.html"
+    },
+    "manifest_version": 3
+}
